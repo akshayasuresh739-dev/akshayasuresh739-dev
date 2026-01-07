@@ -8,8 +8,6 @@ Currently working on GenAI solutions involving **LLMs, RAG pipelines, and docume
 🌍 German (B2) | Experience collaborating with European stakeholders  
 📍 Based in India | Open to global opportunities
 
-
-
 🧠 What I Work On
 
 - **Generative AI & LLMs** – enterprise use cases, not demos  
